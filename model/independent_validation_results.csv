@@ -1,0 +1,16 @@
+text,category,predicted_category,correct
+"I reset my password yesterday, but the portal still says my credentials are invalid.",Account Access,Account Access,True
+"After approving the sign-in on my phone, the browser sends me back to the authentication page instead of opening the workspace.",Account Access,Account Access,True
+My account was locked after several unsuccessful attempts. I need it unlocked so I can sign in.,Account Access,Account Access,True
+I replaced my phone and no longer have access to the authenticator app linked to my profile.,Account Access,Account Access,True
+"The activation link in my welcome email says it has already expired, so I cannot finish creating my account.",Account Access,Account Access,True
+The subscription renewal was charged to my card twice this morning.,Billing,Billing,True
+Our latest invoice has the wrong tax registration number and needs to be reissued.,Billing,Billing,True
+"I ended the subscription before the renewal date, but another monthly fee was taken yesterday.",Billing,Billing,True
+"The portal says my refund was processed ten days ago, but the amount is still missing from my card statement.",Billing,Billing,True
+The checkout total was different from the amount shown on the final receipt.,Billing,Billing,True
+"The analytics page opens, but exporting the report produces an empty spreadsheet.",Technical Support,Technical Support,True
+"Since the latest release, clicking Save does nothing and my changes disappear when I leave the page.",Technical Support,Technical Support,True
+Calendar entries created in our scheduling tool are not appearing in the connected calendar.,Technical Support,Technical Support,True
+"Notifications arrive only after I refresh the browser, even though alerts are enabled.",Technical Support,Technical Support,True
+The mobile application closes whenever I open a PDF attachment.,Technical Support,Technical Support,True

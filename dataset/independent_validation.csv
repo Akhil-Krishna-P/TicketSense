@@ -1,0 +1,16 @@
+text,category
+"I reset my password yesterday, but the portal still says my credentials are invalid.",Account Access
+"After approving the sign-in on my phone, the browser sends me back to the authentication page instead of opening the workspace.",Account Access
+My account was locked after several unsuccessful attempts. I need it unlocked so I can sign in.,Account Access
+I replaced my phone and no longer have access to the authenticator app linked to my profile.,Account Access
+"The activation link in my welcome email says it has already expired, so I cannot finish creating my account.",Account Access
+The subscription renewal was charged to my card twice this morning.,Billing
+Our latest invoice has the wrong tax registration number and needs to be reissued.,Billing
+"I ended the subscription before the renewal date, but another monthly fee was taken yesterday.",Billing
+"The portal says my refund was processed ten days ago, but the amount is still missing from my card statement.",Billing
+The checkout total was different from the amount shown on the final receipt.,Billing
+"The analytics page opens, but exporting the report produces an empty spreadsheet.",Technical Support
+"Since the latest release, clicking Save does nothing and my changes disappear when I leave the page.",Technical Support
+Calendar entries created in our scheduling tool are not appearing in the connected calendar.,Technical Support
+"Notifications arrive only after I refresh the browser, even though alerts are enabled.",Technical Support
+The mobile application closes whenever I open a PDF attachment.,Technical Support
