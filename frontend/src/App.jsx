@@ -533,7 +533,7 @@ function App() {
             {batchStatus === 'complete' && batchResult && (
               <>
                 <section className="batch-analytics-section">
-                  <div className="batch-section-heading"><div><h2>Classification analytics</h2><p>Summary of the tickets processed in this upload.</p></div><button className="secondary-action export-button" type="button" onClick={exportBatchResults}><span className="material-symbols-outlined">download</span>Export classified CSV</button></div>
+                  <div className="batch-section-heading"><div><h2>Classification analytics</h2><p>Summary of the tickets processed in this upload.</p></div><button className="secondary-action export-button" type="button" onClick={exportBatchResults(batchItems)}><span className="material-symbols-outlined">download</span>Export classified CSV</button></div>
                   <div className="analytics-cards">
                     <article className="analytics-card"><span className="analytics-icon blue"><span className="material-symbols-outlined">task_alt</span></span><span className="analytics-label">Processed</span><strong>{batchResult.processed_count}</strong><small>of {batchResult.total_rows} input rows</small></article>
                     <article className="analytics-card"><span className="analytics-icon purple"><span className="material-symbols-outlined">speed</span></span><span className="analytics-label">Average confidence</span><strong>{batchAnalytics.averageConfidence.toFixed(1)}%</strong><small>Across classified tickets</small></article>
